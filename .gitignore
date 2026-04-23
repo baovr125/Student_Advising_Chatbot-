@@ -1,0 +1,9 @@
+# Ẩn file chứa API keys và bí mật
+.env
+
+/chatbot/
+/venv/
+/.venv/
+
+__pycache__/
+*.pyc

@@ -1,0 +1,11 @@
+# Ẩn file chứa API keys và bí mật
+.env
+
+# Ẩn thư mục môi trường ảo (nếu có)
+/chatbot/
+/venv/
+/.venv/
+
+# Ẩn các file cache của Python
+__pycache__/
+*.pyc
